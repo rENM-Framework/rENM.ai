@@ -1,4 +1,4 @@
-# rENM.ai 0.2.0.9000
+# rENM.ai 0.2.0
 * The REPRODUCIBILITY statement says percentages can move by up to about
   20 points, re-measured on 50 runs of the corrected code (was 10 to 30).
 * `render_ai_docx()` gains `narrative` (default `TRUE`). `rENM()` passes
